@@ -1,0 +1,37 @@
+{
+  "name": "crustdata-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Crustdata's real-time B2B data API — company enrichment, people search, job listings, and more via natural language",
+  "type": "module",
+  "bin": {
+    "crustdata-mcp-server": "./build/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "crustdata",
+    "b2b",
+    "sales",
+    "ai",
+    "claude",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  }
+}
